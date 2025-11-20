@@ -122,7 +122,7 @@ class TVal(object):
         """
         :returns: time as nanoseconds, ``long``
         """
-        return self.secs * int(1e9) + self.nsecs
+        return self.secs * 1000000000 + self.nsecs
 
     def __hash__(self):
         """
